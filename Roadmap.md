@@ -5,6 +5,12 @@
 Version | Feature | Status 
 -----|----- | ------
 1.0 | Autogeneration of forms for prescription medicine |  :x: |
-Demo | Submit orders from SMS | [ ] |
+Demo | Give PCMO ability to respond to various orders | :x: |
+Demo | Organize orders for viewing by PCMO | :x: |
+Demo | Store order for viewing by PCMO | :x: |
+Demo | Have a set of list commands for user | :x: |
+Demo | Submit orders from web | :x: |
+Demo | Submit orders from SMS | :x: |
+Demo | Set up a login for PCV and PCMO | :x: |
 Demo | Supplies | :white_check_mark: |
 Demo | Multirole Authentication | :white_check_mark: |
