@@ -4,7 +4,7 @@
 
 Version | Feature | Status 
 -----|----- | ------
-1.0 | Is this working? | x |
 1.0 | Autogeneration of forms for prescription medicine |  :x: |
+Demo | Submit orders from SMS | :x: |
 Demo | Supplies | :white_check_mark: |
 Demo | Multirole Authentication | :white_check_mark: |
