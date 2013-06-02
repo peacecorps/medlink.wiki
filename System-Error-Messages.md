@@ -1,0 +1,17 @@
+**Parse Errors:  **
+
+Your request was not submitted. Please resubmit your request in this Format: 
+PCVID,Supply short name, dose, qty, location.  
+
+
+**Validation Errors: **
+
+PCVID Invalid:  Your request was not submitted because the PCVID was incorrect. Please resubmit your request in this format: PCVID, Supply short name, dose, qty, location.
+
+Supply short name invalid:  Your request was not submitted because supply name was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+
+Dose Invalid:  Your request was not submitted because dose was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+
+Qty Invalid:  Your request was not submitted because quantity was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+
+Location Invalid:  Your request was not submitted because your location was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
