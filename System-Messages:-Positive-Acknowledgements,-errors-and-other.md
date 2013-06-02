@@ -1,6 +1,10 @@
 ## Positive Acknowledgment for successful request submission
 
-Your request has been received. Fulflment details will follow within 24 hrs. Please refrain from multiple requests. 
+Your request has been received. Fulfillment details will follow within 24 hrs via email and text message. 
+
+
+## Duplicate requests within 24 hours
+We have already received your request. Please refrain from sending multiple requests. 
 
 ## PCMO Responses   _(for both web form and text messages)_
 PCMO's respond to medical supply requests within 24 hours. User research conducted with Patrick Stoica revealed the following 4 variations which are presented below. 
