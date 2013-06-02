@@ -23,5 +23,6 @@ Your request was not submitted because dose was incorrect. Please resubmit the r
 ### Qty Invalid:  
 Your request was not submitted because quantity was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
 
-### Location Invalid:  Your request was not submitted because your location was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+### Location Invalid:  
+Your request was not submitted because your location was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
 
