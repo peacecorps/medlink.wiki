@@ -1,3 +1,8 @@
+## Positive Acknowledgment for successful request submission
+
+Your request has been received. Fulflment details will follow within 24 hrs. Please refrain from multiple requests. 
+
+
 ## Parse Errors
 
 Your request was not submitted. Please resubmit your request in this Format: 
@@ -18,4 +23,5 @@ Your request was not submitted because dose was incorrect. Please resubmit the r
 ### Qty Invalid:  
 Your request was not submitted because quantity was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
 
-Location Invalid:  Your request was not submitted because your location was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+### Location Invalid:  Your request was not submitted because your location was incorrect. Please resubmit the request in this format: PCVID, Supply short name, dose, qty, location.
+
