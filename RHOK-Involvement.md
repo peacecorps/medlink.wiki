@@ -19,6 +19,8 @@ RHOK 2013
 
 **DC Spreadsheet**: https://docs.google.com/spreadsheet/ccc?key=0AmvUiioVZlcsdDlCNUlyZ3RrMUV3eTdFSXdxXzZKbHc&usp=sharing
 
+**Presentations Video (timestamps: 37:15 to 43:47)**: http://www.ustream.tv/channel/atlanta-national-day-of-civic-hacking-team-demos
+
 Team/Role + Technologies
 ---------
 
