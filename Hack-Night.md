@@ -11,10 +11,11 @@ register at the following link if you are interested. Food is provided.
  * May know more about future plans by then too.
 
 Possible Hack Night Topics:
- * Performance-oriented
+ * Focus on performance - yslow, etc.
   * https://speakerdeck.com/mirakui/high-performance-rails-long-edition
   * http://www.codelearn.org/blog/rails-cache-with-examples
- * Update on Future GetMeds project plans
+ * Add more specs/tests.
+ * Get update on Future GetMeds project plans.
 
 TODOs:
  * Learn how to set up video for remove team members.
