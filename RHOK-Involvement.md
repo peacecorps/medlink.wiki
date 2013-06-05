@@ -47,6 +47,9 @@ Demo + Blended Solution Story
 =============================
 
 ----------------------------------------------------------------------
+Post-RHOK Articles
+ * http://googledevelopers.blogspot.com/2013/06/hacking-for-change-at-google.html
+
 Create Request
 ------
 
