@@ -21,6 +21,8 @@ RHOK 2013
 
 **Presentations Video (timestamps: 37:15 to 43:47)**: http://www.ustream.tv/channel/atlanta-national-day-of-civic-hacking-team-demos
 
+**Article on Event**: http://ventureatlanta.org/2013/06/national-day-of-civic-hacking-the-atlanta-edition
+
 Team/Role + Technologies
 ---------
 
