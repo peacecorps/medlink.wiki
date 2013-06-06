@@ -38,9 +38,9 @@ GETMEDS/TOUCH ANALYSIS
   * Inside table lines (#/orders/<digit>)
     * "Back to all Orders" button
     * Order From: <number>
-    * <city>, <country>
-    * <number>    <name>    <quantity, like 30mg>
-    * Order Action:
+    * "<city>, <country>"
+    * "<number>    <name>    <quantity, like 30mg>"
+    * "Order Action:"
     * 5 radio buttons: "Delivered to PCV", "PCV Purchase", "Delivered to Hub", "Contact PCMO", "Other"
     * Message box (160 chars)
     * Send button
