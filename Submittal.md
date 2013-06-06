@@ -54,24 +54,4 @@ NDOCH Washington Submittal
 ============================================
 
   * (07) Get list of members and contact information.
-    * John Craft - jcroft@atlantaprogramming.com
-    * Jack Craft - John Craft's son - Please use John Craft's email.
-    * James Dabbs - jamesdabbs@gmail.com
-    * Diane Deseta - ddeseta@gmail.com
-    * Kate Godwin - mkategodwin@gmail.com
-    * Jonathan Howard - apple3.1415926@gmail.com
-    * Clint Lee - clint.s.lee@gmail.com
-    * Gordon Macie - gmacie@gmail.com
-    * Drew Pak - drewpak@gmail.com
-    * John Petitte - john.n.petitte@gmail.com
-    * Luke J Reimer - reimerluke@yahoo.com
-    * Al Snow -- jasnow@hotmail.com
-    * Patrick Stoica - kingblob@gmail.com
-    * Jake Swanson - jakswa@gmail.com
-    * Nate Tate - mrnatetate@gmail.com
-    * Patrick Choquette - Peace Corps HQ Contact - hpchoquette@peacecorps.gov 
-
-    * Caitlyn Bauer - Peace Corps Field Contact - TBD
-    * Kevin Sun - HQ Dev
-    * Danel Trisi - Created Original Problem Statement
-    * Jeffrey Rhodes - Created Original Problem Statement
+<<REMOVED>>
