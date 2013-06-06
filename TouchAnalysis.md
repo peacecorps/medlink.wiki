@@ -2,16 +2,16 @@ GETMEDS/TOUCH ANALYSIS
 ======================
 
   * General
-    * Icon (flag, "Peace Corps", "Medical Supplies", <country>)
+    * Icon (flag, "Peace Corps", "Medical Supplies", {country})
     * Gear
       * About (shows table of orders: "#/orders")
         * 4 columns (Requester, Request Date, Location, Requested Supplies)
       * Settings (Edit User)
-        -1- "Email"
-        -2- "Current Password"
-        -3- "New Password"
-        -4- "Confirm Password"
-        -5- country dropdown (list)
+        1. "Email"
+        2. "Current Password"
+        3. "New Password"
+        4. "Confirm Password"
+        5. country dropdown (list)
       * Help (shows table of orders: "#/orders")
         * 4 columns (Requester, Request Date, Location, Requested Supplies)
       * Logout
@@ -35,11 +35,11 @@ GETMEDS/TOUCH ANALYSIS
     * "Special request for location or dosage"
     * "Add a new supply request" button (duplicates the entry form)
     * Send button
-  * Inside table lines (#/orders/<digit>)
+  * Inside table lines (#/orders/{digit})
     * "Back to all Orders" button
-    * Order From: <number>
-    * "<city>, <country>"
-    * "<number>    <name>    <quantity, like 30mg>"
+    * Order From: {number}
+    * {city}, {country}
+    * {number}    {name}    {quantity, like 30mg}
     * "Order Action:"
     * 5 radio buttons: "Delivered to PCV", "PCV Purchase", "Delivered to Hub", "Contact PCMO", "Other"
     * Message box (160 chars)
