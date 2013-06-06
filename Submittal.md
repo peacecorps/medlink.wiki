@@ -24,6 +24,7 @@ NDOCH Washington Submittal
      * **Other videos?**
    * -11- Photos/Screenshots: <<link>>
      * Slides: http://www.slideshare.net/jasnow/medical-supplies-pres
+     * **Photo Album**: https://plus.google.com/photos/108940396988107668127/albums/5886479943288283249
      * Photo in this article:
        * http://ventureatlanta.org/2013/06/national-day-of-civic-hacking-the-atlanta-edition
      * **More Photos/Screenshots?**
