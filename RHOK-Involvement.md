@@ -23,6 +23,8 @@ RHOK 2013
 
 **Article on Event**: http://ventureatlanta.org/2013/06/national-day-of-civic-hacking-the-atlanta-edition
 
+**Pictures from Event**: https://plus.google.com/photos/108940396988107668127/albums/5886479943288283249
+
 Team/Role + Technologies
 ---------
 
