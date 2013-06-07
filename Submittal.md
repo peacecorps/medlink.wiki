@@ -9,7 +9,7 @@ NDOCH Washington Submittal
    * -03- Primary Contact Name: Al Snow
    * -04- Primary Contact Email: jasnow@hotmail.com
    * -05- Short Overview:
-     * Three easy ways (SMS, Web Browser, and Mobile Browser) for a Peach Corps Volunteer to place a request for their medical supplies with your Peace Corps Medical Supply Officer.
+     * Three easy ways (SMS, Web Browser, and Mobile Browser) for a Peace Corps Volunteer to place a request for their medical supplies with your Peace Corps Medical Supply Officer.
    * -06- What NDoCH event did your attend? Atlanta NDoCH
      * http://www.hackforchange.org/atlanta-national-day-civic-hacking
    * -07- Additional Team Members & Contact Info:
