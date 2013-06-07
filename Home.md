@@ -1,4 +1,4 @@
-Welcome to the rhok-rails wiki!
+Welcome to the Medlink wiki!
 
 * [[Roadmap]]
 * [[RHOK-Involvement]]

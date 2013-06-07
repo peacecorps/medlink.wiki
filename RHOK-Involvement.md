@@ -9,7 +9,7 @@ RHOK 2013
 
 **Web Domain**: http://www.pcmedsupplies.org/
 
-**Road Map**: https://github.com/atlrug-rhok/rhok-rails/wiki/Roadmap
+**Road Map**: https://github.com/atlrug-rhok/medlink/wiki/Roadmap
 
 **Problem Page**: http://www.rhok.org/problems/simple-peace-corps-medical-supplies-order-form
 
@@ -76,7 +76,7 @@ PRE-EVENT
  * Team Github Repo: https://github.com/atlrug-rhok
  * Team Practice projects:
   * https://github.com/jasnow/Practice-Git-with-Rails.git
-  * https://github.com/atlrug-rhok/rhok-rails
+  * https://github.com/atlrug-rhok/medlink
  * Challenges:
   * Offical List: http://www.hackforchange.org/challenges
   * [RHOK 2013/Facebook](https://www.facebook.com/events/466967593381091)

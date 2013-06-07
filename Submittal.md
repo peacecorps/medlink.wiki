@@ -26,7 +26,7 @@ NDOCH Washington Submittal
      * Photo in this article: http://ventureatlanta.org/2013/06/national-day-of-civic-hacking-the-atlanta-edition
      * **More Photos/Screenshots?**
    * -12- Website: http://www.pcmedsupplies.org
-   * -13- Source Code: https://github.com/atlrug-rhok/rhok-rails
+   * -13- Source Code: https://github.com/atlrug-rhok/medlink
    * -14- Project/Story Description:
      * Use Text in http://www.rhok.org/problems/simple-peace-corps-medical-supplies-order-form
    * -15- How Will This Project Have Impact:
@@ -45,7 +45,7 @@ NDOCH Washington Submittal
      * Add innovative solutions to real life Peace Corps problems.
      * **Need more text?**
    * -20- Additional Resources:
-     * Project Wiki: https://github.com/atlrug-rhok/rhok-rails/wiki
+     * Project Wiki: https://github.com/atlrug-rhok/medlink/wiki
      * **Need paragraph.**
    * -21- Additional Files:
      * **Attach files in single zip file.** 
