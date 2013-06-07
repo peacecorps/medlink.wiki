@@ -12,11 +12,12 @@ register at the following link if you are interested. Food is provided.
 
 Possible Hack Night Topics:
  * Focus on performance - yslow, etc.
-  * https://speakerdeck.com/mirakui/high-performance-rails-long-edition
-  * http://www.codelearn.org/blog/rails-cache-with-examples
+   * https://speakerdeck.com/mirakui/high-performance-rails-long-edition
+   * http://www.codelearn.org/blog/rails-cache-with-examples
  * Add more specs/tests.
  * Get update on Future GetMeds project plans.
+ * Learn more about Angular
+   * https://github.com/jmcunningham/AngularJS-Learning
 
 TODOs:
  * Learn how to set up video for remove team members.
-
