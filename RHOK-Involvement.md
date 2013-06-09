@@ -7,7 +7,7 @@ RHOK 2013
 
 **Peace Corps Reference**: http://innovationchallenge.peacecorps.gov/FPS/medicalsupplies/
 
-**Web Domain**: http://www.pcmedsupplies.org/
+**Web Domain**: http://www.pcmedlink.org/
 
 **Road Map**: https://github.com/atlrug-rhok/medlink/wiki/Roadmap
 

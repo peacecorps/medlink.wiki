@@ -24,7 +24,7 @@ If your request order is received without errors you will receive a confirmation
 
 _Fill Out a Web Form_
 
-Just log on to www.pcmedsupplies.org to access the web form.  Then fill out the form and hit submit. You will receive a confirmation message via email and sms that your order has been placed. Within 24 hours you will receive information from your medical supply officer about your order. 
+Just log on to www.pcmedlink.org to access the web form.  Then fill out the form and hit submit. You will receive a confirmation message via email and sms that your order has been placed. Within 24 hours you will receive information from your medical supply officer about your order. 
 
 
 
