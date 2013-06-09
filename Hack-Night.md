@@ -16,8 +16,9 @@ Possible Hack Night Topics:
    * http://www.codelearn.org/blog/rails-cache-with-examples
  * Add more specs/tests.
  * Get update on Future GetMeds project plans.
- * Learn more about Angular
+ * Learn more about Angular and Javascript
    * https://github.com/jmcunningham/AngularJS-Learning
+   * http://www.codersgrid.com/2013/06/09/free-javascript-and-python-ebooks
 
 TODOs:
  * Learn how to set up video for remove team members.
