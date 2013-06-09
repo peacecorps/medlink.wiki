@@ -1,5 +1,6 @@
  * [[Home]]
- * [[ABOUT PAGE]]
+ * [[Interactive Simulation]]
+ * [[Help PAGE]]
  * [[RHOK-Involvement]]
  * [[Roadmap]]
  * [[FAQ]]
