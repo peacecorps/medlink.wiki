@@ -10,4 +10,4 @@
  * [[Hack-Night]]
  * [[Submittal]]
  * [[TouchAnalysis]]
- * [[ [New Wireframes](http://share.axure.com/5DCVKG/) ]]
+ * [New Wireframes](http://share.axure.com/5DCVKG/)
