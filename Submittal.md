@@ -19,6 +19,7 @@ NDOCH Washington Submittal
      * http://innovationchallenge.peacecorps.gov/FPS/medicalsupplies/
    * -10- Video Link:
      * Presentations Video (timestamps: 37:15 to 43:47): http://www.ustream.tv/channel/atlanta-national-day-of-civic-hacking-team-demos
+     * http://www.hypepotamus.com/atlanta-comes-together-for-national-day-of-civic-hacking
      * **Other videos?**
    * -11- Photos/Screenshots:
      * **Slides**: http://www.slideshare.net/jasnow/medical-supplies-pres
