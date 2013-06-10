@@ -3,9 +3,6 @@ Welcome to the Medlink wiki!
  * [[Home]] - This wiki page
 
  * Requirements Related
-   * [[FAQ]]
-   * [[Help PAGE]]
-   * [[Interactive Simulation]]
    * [[Roadmap]]
    * [[User-Authentication]]
    * [[System-Messages:-Positive-Acknowledgements,-errors-and-other]]
@@ -21,5 +18,5 @@ Welcome to the Medlink wiki!
 
  * [[Submittal]]
  * [[Media_Links]]
- * [[Submittal.md Summary]]
+ * [[Submittal]]
 
