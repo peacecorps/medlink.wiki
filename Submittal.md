@@ -13,20 +13,19 @@ NDOCH Washington Submittal
    * -06- What NDoCH event did your attend? Atlanta NDoCH
      * http://www.hackforchange.org/atlanta-national-day-civic-hacking
    * -07- Additional Team Members & Contact Info:
-     * **See List Below.**
-   * -08- What Challenge Did You Address? **Set -09-**
+     * **See List Below.** **********************************************************************
+   * -08- What Challenge Did You Address? **See -09-**
    * -09- If not on the list, please describe: **See Link below**
      * http://innovationchallenge.peacecorps.gov/FPS/medicalsupplies/
    * -10- Video Link:
      * Presentations Video (timestamps: 37:15 to 43:47): http://www.ustream.tv/channel/atlanta-national-day-of-civic-hacking-team-demos
      * http://www.hypepotamus.com/atlanta-comes-together-for-national-day-of-civic-hacking
-     * **Other videos?**
    * -11- Photos/Screenshots:
      * **Slides**: http://www.slideshare.net/jasnow/medical-supplies-pres
      * **Photo Album**: https://plus.google.com/photos/108940396988107668127/albums/5886479943288283249
      * Photo in this article: http://ventureatlanta.org/2013/06/national-day-of-civic-hacking-the-atlanta-edition
+     * Photos of the event: Photos on Flickr: http://flic.kr/s/aHsjFHJi44
      * **Tag Audio** (timestamps: 13:15 to 14:45): http://www.tagtvonline.com/tag-radio/tech-talk/viewvideo/676/tech-talk/patrick-choquette-peace-corp-acting-director-of-innovation-terry-allen-organizer-random-hacks-of-kindness-atlanta
-     * **More Photos/Screenshots?**
    * -12- Website: http://www.pcmedlink.org
    * -13- Source Code: https://github.com/atlrug-rhok/medlink
    * -14- Project/Story Description:
@@ -48,12 +47,17 @@ NDOCH Washington Submittal
      * Peace Corps struggles to keep up with the changing world of technology due to our limited budget, and 5-year cap on all employees that is written into the Peace Corps Act. This collaboration between current and former Peace Corps Volunteers with the civic hackers allows the agency to keep up and provides a space for outside the box thinking and risk taking that is not easily done with little resources going towards research and development. 
    * -20- Additional Resources:
      * Project Wiki: https://github.com/atlrug-rhok/medlink/wiki
-     * **Need paragraph.**
+     * Twitter Stream: https://twitter.com/search/realtime?q=%23civichacksatl%20from:chrismetcalf&src=typd
    * -21- Additional Files:
-     * **Attach files in single zip file.** 
+
 
 -07- Additional Team Members & Contact Info:
 ============================================
 
   * (07) Get list of members and contact information.
 <<REMOVED>>
+
+  * TODOS:
+    * (10) **Other videos?**
+    * (11) **More Photos/Screenshots?**
+    * (21) **Attach files in single zip file.** 
