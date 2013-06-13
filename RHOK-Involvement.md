@@ -42,7 +42,7 @@ Team/Role + Technologies
 * Patrick Stoica - **Angular**/Front-end - http://patrickstoica.com - Anular
 * Kate Godwin - UI/UX - http://kategodwin.com
 * Drew Pak - UI/UX - http://drewpak.com
-* Diane Desela - UX
+* Diane Deseta - UX Strategy -http://www.uxmentors.com  
 * Patrick Choquette - Peace Corps Contact/Sponsor
 * Danel Trisi and Jeffery Rhodes - Both former Peace Corps Volunteers who now work as staff here at HQ. They are the authors of the problem statement and just finished up a huge research project on this exact issue.
 * Caitlin Bauer - Current Peace Corps Volunteer in Ghana that proposed a very similar challenge.
