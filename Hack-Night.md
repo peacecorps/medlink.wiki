@@ -17,12 +17,15 @@ Proposed Hack Night Schedule
   * 7:30pm: Skype/Q&A with PC/Patrick
 
 Possible Hack Night Topics:
-  * Get update on Future GetMeds project plans. (ROADMAP)
+  * Get update on Future Metlink project plans. (ROADMAP)
+  * Set up environment for new folks
+  * Practice Git Workflwo.
   * Learn more about Angular and Javascript
     * https://github.com/jmcunningham/AngularJS-Learning
     * http://www.codersgrid.com/2013/06/09/free-javascript-and-python-ebooks
-  * Help folks be more active.
+  * Set up Super user code.
   * Add more specs/tests.
+  * Help folks be more active.
   * Focus on performance - yslow, etc.
     * https://speakerdeck.com/mirakui/high-performance-rails-long-edition
     * http://www.codelearn.org/blog/rails-cache-with-examples
