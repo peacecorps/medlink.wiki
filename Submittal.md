@@ -4,7 +4,7 @@ NDOCH Washington Submittal
  * http://hackforchange.org/submit
 
  * **SUBMITTAL FORM FIELDS:**
-   * -01- TITLE: GetMeds: Peace Corps Medical Supplies Ordering Form
+   * -01- TITLE: PC Medlink: Peace Corps Medical Supplies Ordering Form
    * -02- Project/Story Type: Software Project
    * -03- Primary Contact Name: Al Snow
    * -04- Primary Contact Email: jasnow@hotmail.com
@@ -55,9 +55,4 @@ NDOCH Washington Submittal
 ============================================
 
   * (07) Get list of members and contact information.
-<<REMOVED>>
-
-  * TODOS:
-    * (10) **Other videos?**
-    * (11) **More Photos/Screenshots?**
-    * (21) **Attach files in single zip file.** 
+<<REMOVED >>
