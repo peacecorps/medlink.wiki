@@ -25,6 +25,8 @@ RHOK 2013
 
 **Pictures from Event**: https://plus.google.com/photos/108940396988107668127/albums/5886479943288283249
 
+**Peace Corps Alumni Article**: http://venturebeat.com/2013/06/15/how-i-learned-to-survive-silicon-valley-while-living-in-a-rice-paddy
+
 Team/Role + Technologies
 ---------
 
