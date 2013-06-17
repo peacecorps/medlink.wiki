@@ -14,7 +14,7 @@ Proposed Hack Night Schedule
   * 6pm: Setup
   * 6:30pm: Brainstorming more ways to help out
   * 7pm: Eat
-  * 7:30pm: Skype/Q&A with PC/Patrick
+  * 7:45pm: Skype/Q&A with PC/Patrick
 
 Possible Hack Night Topics:
   * Get update on Future Metlink project plans. (ROADMAP)
