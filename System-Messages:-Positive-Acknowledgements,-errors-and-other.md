@@ -7,7 +7,8 @@ Your request has been received. Fulfillment details will follow within 24 hrs vi
 We have already received your request. Please refrain from sending multiple requests. 
 
 ## PCMO Responses   _(for both web form and text messages)_
-PCMO's respond to medical supply requests within 24 hours. User research conducted with Patrick Choquette revealed the following 4 variations which are presented below. 
+PCMO's respond to medical supply requests within 24 hours. User research conducted with Patrick Choquette revealed the following 4 variations which are presented below.
+These messages are located in medlink\app\assets\javascripts\controllers\order_show.coffee
 
 * 1)Pickup: Please pick up your request at this [enter location here] by this [enter date here].
 * 2) Purchase & Reimburse: We do not have your requested item in stock please purchase elsewhere and allow us to reimburse you. 
