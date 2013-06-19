@@ -31,7 +31,8 @@ METLINK/TOUCH ANALYSIS
     * 10 columns (ID, Placed, Last updated, First name, Last name, Email, Phone, Item, Amount, Fulfilled?
 
   * "#/orders/new"
-    * Name
+    * First Name
+    * Last Name
     * PCV ID
     * "Select Medical Supply" dropdown (list)
     * Fields: Dosage, Unit, Quantity
