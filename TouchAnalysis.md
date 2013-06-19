@@ -1,47 +1,49 @@
-GETMEDS/TOUCH ANALYSIS
+METLINK/TOUCH ANALYSIS
 ======================
 
   * General
     * Icon (flag, "Peace Corps", "Medical Supplies", {country})
     * Gear
-      * About (shows table of orders: "#/orders")
-        * 4 columns (Requester, Request Date, Location, Requested Supplies)
-      * Settings (Edit User)
-        1. "Email"
-        2. "Current Password"
-        3. "New Password"
-        4. "Confirm Password"
-        5. country dropdown (list)
-      * Help (shows table of orders: "#/orders")
-        * 4 columns (Requester, Request Date, Location, Requested Supplies)
+      * Settings (Edit User: "#/users/edit")
+        * "Email", "Phone Number", City, "Current Password", "New Password", "Password Confirmation" 
+      * Help (shows table of orders: "#/help")
+        * How to order personal medical supplies
+          * Send an SMS
+          * Fill Out a Web Form
+        * "I received a confirmation that my request was received - now what happens?"
+          * Pick Up
+          * Delivery
+          * Purchase
+        * I received an error - what do I do?
+          * Errors due to incorrect typing.
+          * Duplicate Requests for Same Medication
+          * Network Connectivity
       * Logout
-  * SignIn Form  ("users/sign_in#/sign_in")
-    * "Sign in", username, password, "Sign in", "Sign up", "Forgot your password?"
+  * SignIn Form  ("#/users/sign_in")
+    * "Sign in", Email, Password, "Sign in", "Sign up"
   * SignUp Form
     * "Sign Up"
-    * "First Name", "Last Name"
-    * "Email", "Password", "Confirm Password", "PCV ID", "City", Country
-  * "Sign up", "Sign in" "Forgot your password?"
-  * ForgotYourPassword Form
-    * "Forgot your password?"
-    * Email
-    * "Send me reset password instructions" button
-    * "Sign in", "Sign up"
+    * "First Name", "Last Name", "Email", "Password", "PCV ID", "Phone Number", "City", Country (menu), Password, "Password Confirmation"
+  * Orders Page ("#/orders") (when you log in)
+    * 4 columns (Requester, Request Date, Location, Requested Supplies)
+    * Download button
+  * CSV File
+    * 10 columns (ID, Placed, Last updated, First name, Last name, Email, Phone, Item, Amount, Fulfilled?
+
   * "#/orders/new"
-    * Icon 
-    * Number
+    * Name
+    * PCV ID
     * "Select Medical Supply" dropdown (list)
     * Fields: Dosage, Unit, Quantity
-    * "Special request for location or dosage"
+    * "Special requests for location or dosage"
     * "Add a new supply request" button (duplicates the entry form)
     * Send button
-  * Inside table lines (#/orders/{digit})
+  * Inside table lines ("#/orders/{digit}")
     * "Back to all Orders" button
-    * Order From: {number}
+    * Order From: Name "PCV ID"
     * {city}, {country}
-    * {number}    {name}    {quantity, like 30mg}
+    * {number}    {name}    {quantity, like 30mg} {special instructions}
     * "Order Action:"
-    * 5 radio buttons: "Delivered to PCV", "PCV Purchase", "Delivered to Hub", "Contact PCMO", "Other"
+    * 4 radio buttons: "Delivered to PCV", "PCV Purchase", "Delivered to Hub", "Special Instructions"
     * Message box (160 chars)
     * Send button
-
