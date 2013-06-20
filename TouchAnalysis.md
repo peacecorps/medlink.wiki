@@ -23,14 +23,14 @@ METLINK/TOUCH ANALYSIS
     * "Sign in", Email, Password, "Sign in", "Sign up"
   * SignUp Form
     * "Sign Up"
-    * "First Name", "Last Name", "Email", "Password", "PCV ID", "Phone Number", "City", Country (menu), Password, "Password Confirmation"
+    * "First Name", "Last Name", "Email", "PCV ID", "Phone Number", "City", Country (menu), Password, "Password Confirmation"
   * Orders Page ("#/orders") (when you log in)
     * 4 columns (Requester, Request Date, Location, Requested Supplies)
     * Download button
   * CSV File
     * 10 columns (ID, Placed, Last updated, First name, Last name, Email, Phone, Item, Amount, Fulfilled?
 
-  * "#/orders/new"
+  * New Order ("#/orders/new")
     * First Name
     * Last Name
     * PCV ID
