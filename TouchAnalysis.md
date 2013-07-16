@@ -3,7 +3,7 @@ METLINK/TOUCH ANALYSIS
 
   * General
     * Icon (flag, "Peace Corps", "Medical Supplies", {country})
-    * Gear
+    * Gear **(NOTE: Not on SignIn Page)**
       * Settings (Edit User: "#/users/edit")
         * "Email", "Phone Number", City, "Current Password", "New Password", "Password Confirmation" 
       * Help (shows table of orders: "#/help")
@@ -38,7 +38,7 @@ METLINK/TOUCH ANALYSIS
     * Fields: Dosage, Unit, Quantity
     * "Special requests for location or dosage"
     * "Add a new supply request" button (duplicates the entry form)
-    * Send button
+    * Submit button
   * Inside table lines ("#/orders/{digit}")
     * "Back to all Orders" button
     * Order From: Name "PCV ID"
