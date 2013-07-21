@@ -2,5 +2,5 @@
  * If you are stop working on something, please take your name off of it.
  * If you can improve an issue description, please improve it.
  * If you can add to an issue description, please add it.
- * If you need new label, add them or ask Al.
+ * If you need new label (tag), add them or ask Al.
 
