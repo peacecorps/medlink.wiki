@@ -1,6 +1,3 @@
-Issues Rules
-============
-
  * If you are working on something, please make an issue and assign it to yourself.
  * If you are stop working on something, please take your name off of it.
  * If you can improve an issue description, please do it.
