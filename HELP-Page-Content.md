@@ -32,13 +32,13 @@ Just log on to www.pcmedlink.org to access the web form.  Then fill out the form
 
 Once you have placed your request, your Peace Corps Medical Officer will reply with details about your request within 24 hours.  Your instructions will contain the following information which is dependent on which method your PCMO determines is most appropriate to fulfill your request. There are 3 methods of fulfillment: 
 
-_Pick Up _
+_Pick Up:_
 Your PCMO will provide where the medication is located and indicate the soonest possible date that it will be available. 
 
-_Delivery_
+_Delivery:_
 Your PCMO will provide you a date range as to when your medication will be dropped off at your location. 
 
-_Purchase_
+_Purchase:_
 If it is not possible for your PCMO to fulfill your request then he/she will recommend that you purchase your medication through an outside vendor. You will receive instructions on what is required in order for your purchase to be reimbursed. 
 
 
@@ -51,13 +51,13 @@ for help.
 
 Here are some of the most common errors you might run into. 
 
-_Typing Errors_
+_Typing Errors:_
 If you receive a message that indicates that something is invalid, for example your dose or pcvid, you may have either typed in the wrong number of characters or the wrong description. In either case you should resubmit your entire order. 
 
-_Duplicate Requests for Same Medication_
+_Duplicate Requests for Same Medication:_
 If you request the same medication within 24 hours of your first order you will receive an automated system response that the order was already received. 
 
-_Network Connectivity_
+_Network Connectivity:_
 If you do not receive any confirmation of any kind within 24 hours of your initial request it may not have been received due to poor network connectivity. It is recommended that you resubmit your order. 
 
 
