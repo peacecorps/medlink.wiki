@@ -4,9 +4,10 @@ Ordering Medical Supplies for personal use has never been easier.
 
 There are three easy ways to place a request: 
 
-1) Use SMS to send a text. 
-2) Use one of these two mobile browsers, either Android or IOS.
-3) Use a desktop web browser.
+<li>
+<ol>Use SMS to send a text.</ol> 
+<ol>Use one of these two mobile browsers, either Android or IOS.</ol>
+<ol>Use a desktop web browser.</ol><li>
 
 
 
