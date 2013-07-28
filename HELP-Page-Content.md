@@ -51,7 +51,7 @@ for help.
 
 Here are some of the most common errors you might run into. 
 
-_Typing Errors _
+_Typing Errors_
 If you receive a message that indicates that something is invalid, for example your dose or pcvid, you may have either typed in the wrong number of characters or the wrong description. In either case you should resubmit your entire order. 
 
 _Duplicate Requests for Same Medication_
