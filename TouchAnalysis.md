@@ -8,8 +8,12 @@ METLINK/TOUCH ANALYSIS
     * "Desktop Sign In" simulation
       * "Sign In Form"
 
-  * SignIn Form  ("#/users/sign_in")
+  * desktop - SignIn Form  ("#/users/sign_in")
     * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button, "Forgot Password"
+
+  * mobile - SignIn Form  ("#/users/sign_in")
+    * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button, "Forgot Password"
+
   * "mobile - Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Submit button  
 
