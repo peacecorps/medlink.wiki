@@ -9,10 +9,12 @@ METLINK/TOUCH ANALYSIS
       * "Sign In Form"
 
   * desktop - SignIn Form  ("#/users/sign_in")
-    * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button, "Forgot Password"
+    * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button,
+      "Forgot Password"
 
   * mobile - SignIn Form  ("#/users/sign_in")
-    * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button, "Forgot Password"
+    * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button,
+      "Forgot Password"
 
   * "mobile - Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Submit button  
@@ -28,7 +30,8 @@ METLINK/TOUCH ANALYSIS
 **AL> MUST ADD DOSAGE BACK.**
     * (NEW) "Special instructions area"
     * (DROP) "Special requests for location or dosage"
-    * (DROP) "Add a new supply request" button (duplicates the entry form)
+    * (DROP) "Add a new supply request" button (duplicates the
+      entry form)
     * Submit button
 
   * General
@@ -52,7 +55,8 @@ METLINK/TOUCH ANALYSIS
         "City", Country (menu), Password, "Password Confirmation"
 
   * PCV - Request History
-    * "Request History" title, Gear, table(Supply, Dose, QTY, Request, Response)
+    * "Request History" title, Gear, table(Supply, Dose, QTY,
+      Request, Response)
 **AL> Missing ICON in simulation**
 
   * PCMO - Request Manager
@@ -66,18 +70,21 @@ METLINK/TOUCH ANALYSIS
         Last Name, Supply, Dosage, Quantity, Location, Request)
 
   * PCV - Request History
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
+      Gear, Current Month"
     * "Request History" title, table(First Name, Last Name, PCVID, Supply,
         Dosage, Quantity, Location, Requested, Fulfilled, Received)
 **AL> Fix "Recived"**
 
   * PCMO - Reports
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
+      Current Month"
     * "Reports" title, "Click the report button to download a .csv file"
     * 3 buttons (Supply Requests, Fulfillment History, Request History)
 
   * PCMO - Place a Request
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
+      Gear, Current Month"
     * "Place a Request" title, "Select Volunteer to request for" menu
     * "Select Supply" dropdown (list)
     * (NEW) Location
@@ -87,15 +94,16 @@ METLINK/TOUCH ANALYSIS
     * Submit button
 
   * PCMO - Response Page
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
-    * table (TBD)
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
+      Current Month", table (TBD)
 *8AL> No column values**
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
       Purchase & Reimburse, Special Instructions
     * "Edit Default SMS", <textbox>, "Send Response" button
 
   * PCMO - Responded
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
+      Gear, Current Month"
     * "Request Manager" title
       * "Past Due Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Dosage, Quantity, Location, Request)
@@ -105,7 +113,8 @@ METLINK/TOUCH ANALYSIS
         Last Name, Supply, Dosage, Quantity, Location, Request)
 
   * PCMO - Help
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear, Current Month"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
+      Gear, Current Month"
     * text
 
   * PCMO - Change Password
@@ -114,7 +123,8 @@ METLINK/TOUCH ANALYSIS
             "New Password", "Confirm Password", Update button
 
   * Admin - Home
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * "Add User" subtitle, FirstName, LastName, Address/location,
       Country menu, PCVID, AssignRole, Add button
     * "Edit Account" subtitle, "Select Volunteer to edit", FirstName,
@@ -122,7 +132,8 @@ METLINK/TOUCH ANALYSIS
       "Assign PCMO", Edit button
 
   * Admin - Request Manager
-    * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request,
+      Reports), Gear
     * "Request Manager" title
     * "Select Country" menu
     * "Past Due Requests" subtitle", table: (PCVID, First Name,
@@ -133,13 +144,16 @@ METLINK/TOUCH ANALYSIS
       Last Name, Supply, Dosage, Quantity, Location, Request)
 
   * Admin - Reports
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
-    * "Reports" title, "Click the report button to download a .csv file"
-    * 6 buttons (Supply Requests, Fulfillment History, Request History,
-      Recently Added Users, )Recently Edited Users, PCMO Response Times)
-
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear, "Reports" title,
+    * "Click the report button to download a .csv file"
+    * 6 buttons (Supply Requests, Fulfillment History, Request
+      History, Recently Added Users, )Recently Edited Users,
+      PCMO Response Times)
+     
   * Admin - Place a Request
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * "Place a Request" title, "Select Volunteer to request for" menu
     * "Select Supply" dropdown (list)
     * (NEW) Location
@@ -149,7 +163,8 @@ METLINK/TOUCH ANALYSIS
     * Submit button
 
   * Admin - Response Page
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * table (TBD)
 **AL> No column values**
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
@@ -157,7 +172,8 @@ METLINK/TOUCH ANALYSIS
     * "Edit Default SMS", <textbox>, "Send Response" button
 
   * Admin - Fulfilled Order
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * "Request Manager" title
       * "Past Due Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Dosage, Quantity, Location, Request)
@@ -169,11 +185,13 @@ METLINK/TOUCH ANALYSIS
 **AL> Fix "Recived"**
 
   * Admin - Help
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * text (TBD)
 
   * Admin - Change Password
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request, Reports), Gear
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * "Change Password" title, Email, "Current Password",
             "New Password", "Confirm Password", Update button
 
@@ -185,25 +203,18 @@ METLINK/TOUCH ANALYSIS
 
 ---------------------------------------------------------------------- 
 EXTRA
-  * "I received a confirmation that my request was received - now what happens?"
+  * (GONE) Orders Page ("#/orders") (when you log in)
+    * 4 columns (Requester, Request Date, Location, Requested Supplies)
+    * "Order" button (new orders)
+    * Download button
+  * CSV File
+    * 10 columns (ID, Placed, Last updated, First name, Last name,
+      Email, Phone, Item, Amount, Fulfilled?
+
+  * "I received a confirmation that my request was received - now
+      what happens?"
   * I received an error - what do I do?
   * Errors due to incorrect typing.
   * Duplicate Requests for Same Medication
   * Network Connectivity
 
-  * Orders Page ("#/orders") (when you log in)
-    * 4 columns (Requester, Request Date, Location, Requested Supplies)
-    * "Order" button (new orders)
-    * Download button
-  * CSV File
-    * 10 columns (ID, Placed, Last updated, First name, Last name, Email, Phone, Item, Amount, Fulfilled?
-
-  * Inside table lines ("#/orders/{digit}")
-    * "Back to all Orders" button
-    * Order From: Name "PCV ID"
-    * {city}, {country}
-    * {number}    {name}    {quantity, like 30mg} {special instructions}
-    * "Order Action:"
-    * 4 radio buttons: "Delivered to PCV", "PCV Purchase", "Delivered to Hub", "Special Instructions"
-    * Message box (160 chars)
-    * Send button
