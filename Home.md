@@ -21,4 +21,5 @@ Welcome to the Medlink wiki!
    * [[Submittal]]
    * [[Media_Links]]
    * [[Summary]]
-   * [[Paul's Pictures][https://plus.google.com/photos/113892913618761149737/albums/5909804394631383233]]
+   * [Paul's Pictures](https://plus.google.com/photos/113892913618761149737/albums/5909804394631383233)
+
