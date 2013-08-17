@@ -11,30 +11,25 @@ METLINK/TOUCH ANALYSIS
   * "Mobile Sign In" ("#/users/sign_in")
     * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button,
       "Forgot Password" link
-    -- AL: no change
 
   * "mobile - Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Cancel
        button, Submit button  
-    -- AL: new cancel button
+    -- TODO: Diane?: new cancel button
 
-  * Mobile "Success" page
+  * Mobile "Success" dialog
     * "Success!", <instructions>
-    -- AL: new section (add all)
 
   * "Desktop Sign In" ("#/users/sign_in")
     * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button,
       "Forgot Password" link
-    -- AL: no change
 
   * "Desktop Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Submit button  
-    -- AL: new section (add all)
-    -- AL: no cancel?
+    -- TODO: Diane?: no cancel?
 
-  * Desktop "Success" page
+  * Desktop "Success" dialog
     * Logo, PCMED link, "Success!", <instructions>
-    -- AL: new section (add all)
 
   * "PCV - Request Form" (was: New Order ("#/orders/new"))
     * "Request" title, Gear
@@ -44,15 +39,13 @@ METLINK/TOUCH ANALYSIS
     * "Select Supply" dropdown (list)
     * Location
     * Quantity (drop "Dosage" and "Unit")
-    * (NEW) Unit
+    * (NEW) Units
     * "Special instructions area"
     * Submit button
-    -- AL: Add Unit text field.
 
-  * "Success!" form (after "PCV Request Form")
+  * "Success!" dialog (after "PCV Request Form")
     * Success title, Gear, <instructions>, "Order Another Supply"
       button, "Log Out" button 
-    -- AL: Add whole section.
 
   * General
     * Icon (flag, "Peace Corps", "Medical Supplies", {country})
@@ -62,20 +55,17 @@ METLINK/TOUCH ANALYSIS
       * Change Password (Edit User: "#/users/edit")
         * "Change Password", Gear, Email, "Current Password",
             "New Password", "Confirm Password", Update button
-        -- AL: no change
       * Help (shows table of orders: "#/help")
         * How to order personal medical supplies
           * Send an SMS
           * Fill Out a Web Form
-        -- AL: more stuff
 -- AL: Compare text with app.
       * Sign Out (was "Log out")
-    -- AL: no change
 
   * "PCV - Request History" (probably mobile)
     * "Request History" title, Gear, table(Supply, Dose, QTY,
       Request, Response)
-    -- AL: "Dose"?
+    -- TODO: Diane?: "Dose"?
 
   * "PCMO - Request Manager"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
@@ -86,14 +76,12 @@ METLINK/TOUCH ANALYSIS
         Last Name, Supply, Unit, Quantity, Location, Request)
       * "Response Tracker" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request)
-    -- AL: Changed "Dosage" to "Unit" (3 times).
 
   * PCV - Request History
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear      
     * "Request History" title, Current Month, table(First Name, 
         Last Name, PCVID, Supply, Unit, Quantity, Location, Requested,
         Fulfilled, Received)
-    -- AL: Changed "Dosage" to "Unit.
 
   * PCMO - Reports
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
@@ -101,31 +89,26 @@ METLINK/TOUCH ANALYSIS
       file"
     * 3 buttons (Supply Requests, Fulfillment History, Request
       History)
-    -- AL: Removed "Current Month" list
 
   * PCMO - Place a Request
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear
     * "Place a Request" title, "Select Volunteer to request for" menu
     * "Select Supply" dropdown (list)
-    * (NEW) "Select Supply"
     * Location
-    * Unit
+    * Units
     * Quantity
-    * (NEW) "Special instructions area"
+    * "Special instructions area"
     * Submit button
-    -- AL: Removed "Current Month" list
-    -- AL: Changed "Dosage" to "Unit.
 
   * PCMO - Response Page
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
       table (TBD)
-    -- AL: No column titles (no change).
+    -- TODO: No column titles (no change).
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
       Purchase & Reimburse, Special Instructions
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
-    -- AL: Removed "Current Month" list
 
   * PCMO - Responded
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
@@ -138,13 +121,11 @@ METLINK/TOUCH ANALYSIS
       * "Response Tracker" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request,
         Response, Fulfilled, Received)
-    -- AL: Changed "Dosage" to "Unit" (3 times)
 
   * PCMO - Help
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear
     * text
-    -- AL: Removed current month
     -- AL: Compare text with App.
 
   * PCMO - Change Password
@@ -161,7 +142,6 @@ METLINK/TOUCH ANALYSIS
     * "Edit Account" subtitle, "Select Volunteer to edit", FirstName,
       LastName, Address/location, Country menu, (NEW) EmailAddress,
       PCVID, AssignedRole, "Assign PCMO", Edit button
-    -- AL: Add "(NEW)" fields.
  
   * Admin - Request Manager (part 1)
     * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request,
@@ -194,7 +174,7 @@ METLINK/TOUCH ANALYSIS
     * "Place a Request" title, "Select Volunteer to request for" menu
     * "Select Supply" dropdown (list)
     * Location
-    * Unit
+    * Units
     * Quantity
     * "Special instructions area" textbox
     * Submit button
