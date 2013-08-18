@@ -106,7 +106,7 @@ METLINK/TOUCH ANALYSIS
       table (TBD)
     -- TODO: No column titles (no change).
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
-      Purchase & Reimburse, Special Instructions
+       Purchase & Reimburse, Special Instructions)
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
 
