@@ -12,10 +12,10 @@ METLINK/TOUCH ANALYSIS
     * Logo, PCMED link, "Sign In", Email, Password, "Sign In" button,
       "Forgot Password" link
 
-  * "mobile - Forgot password"
+  * "Mobile - Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Cancel
        button, Submit button  
-    -- TODO: Diane?: new cancel button
+-- TODO: Diane?: new cancel button for "Mobile - Forgot password"?
 
   * Mobile "Success" dialog
     * "Success!", <instructions>
@@ -25,92 +25,195 @@ METLINK/TOUCH ANALYSIS
       "Forgot Password" link
 
   * "Desktop Forgot password"
-    * "Forgot Password", <instructions>, Email, PCVID, Submit button  
-    -- TODO: Diane?: no cancel?
+    * Logo, PCMED link, "Forgot Password", <instructions>, Email,
+      PCVID, Submit button  
+-- TODO: Diane?: no cancel on "Desktop Forgot password"?
 
   * Desktop "Success" dialog
     * Logo, PCMED link, "Success!", <instructions>
 
-  * "PCV - Request Form" (was: New Order ("#/orders/new"))
-    * "Request" title, Gear
-    * First Name
-    * Last Name
-    * PCV ID
-    * "Select Supply" dropdown (list)
-    * Location
-    * Quantity (drop "Dosage" and "Unit")
-    * (NEW) Units
-    * "Special instructions area"
-    * Submit button
-
-  * "Success!" dialog (after "PCV Request Form")
-    * Success title, Gear, <instructions>, "Order Another Supply"
-      button, "Log Out" button 
-
   * General
     * Icon (flag, "Peace Corps", "Medical Supplies", {country})
     * Gear **(NOTE: Not on SignIn Page)**
-      * Request Supply (goes to "Request Form" below)
-      * Request History (goes to "PCV Request History" below)
+      * Request Supply (goes to "Request Form" below; not)
+-- TODO: "Request Supply not on admin home page.
+      * Request History (goes to "Request History" below)
       * Change Password (Edit User: "#/users/edit")
         * "Change Password", Gear, Email, "Current Password",
             "New Password", "Confirm Password", Update button
       * Help (shows table of orders: "#/help")
-        * How to order personal medical supplies
-          * Send an SMS
-          * Fill Out a Web Form
--- AL: Compare text with app.
+        * <help text>
+-- TODO: Compare help text with app.
       * Sign Out (was "Log out")
 
-  * "PCV - Request History" (probably mobile)
-    * "Request History" title, Gear, table(Supply, Dose, QTY,
-      Request, Response)
-    -- TODO: Diane?: "Dose"?
+......................................................................
+ADMIN
+......................................................................
 
-  * "PCMO - Request Manager"
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
+  * "Admin - Home"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * "Add User" subtitle, FirstName, LastName, Address/location,
+      Country menu, PhoneNumber, EmailAddress, PCVID,
+      AssignRole, Add button
+    * "Edit Account" subtitle, "Select Volunteer to edit", bar,
+      FirstName, LastName, Address/location, Country menu, 
+      EmailAddress, PCVID, AssignedRole, "Assign PCMO", Edit button
+-- TODO: Missing "Assign PCMO" field.
+  
+  * "Admin - Request Manager" (part 1)
+    * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request,
+      Reports), Gear
+    * "Request Manager" title
+    * "Select Country" menu
+-- TODO: Missing "Select Country" for "Admin - Request Manager"
+    * FYI: Must select a country before you get the tables (part 2).
+
+  * "Admin - Request Manager" (part 2)
+    * "Past Due Requests" subtitle", table: (PCVID, First Name,
+      Last Name, Supply, Unit, Quantity, Location, Request)
+    * "Pending Requests" subtitle", table: (PCVID, First Name,
+      Last Name, Supply, Unit, Quantity, Location, Request)
+    * "Response Tracker" subtitle", table: (PCVID, First Name,
+      Last Name, Supply, Unit, Quantity, Location, Request,
+      Response, Fulfilled, Received)
+-- TODO: Wrong columns in "Admin - Request Manager"
+
+  * "Admin - Reports"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear, "Reports" title,
+    * "Click the report button to download a .csv file"
+    * 6 buttons (Supply Requests, Fulfillment History, Request
+      History, Recently Added Users, Recently Edited Users,
+      PCMO Response Times)
+-- TODO: Wrong buttons in "Admin - Reports"
+
+  * "Admin - Place a Request"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * "Place a Request" title, "Select Volunteer to request for" menu
+-- TODO: Wrong Title "Request Form" - should be "Place a Request"
+-- TOOD: no bar
+    * bar, "Select Supply" dropdown (list)
+    * Location
+    * Units /* NOTE: app has "Units"; Simulation has "Unit" */
+    * Quantity
+-- TODO: Quantity is before Units in app but after in simulation.
+    * "Special instructions area" textbox
+    * Submit button
+
+  * "Admin - Help"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * "Help" Title, "NEED SPECIAL HELP TEXT"
+-- TODO: NEED SPECIAL HELP TEXT for admin
+
+  * "Admin - Change Password"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * "Change Password" title, email@email.com, "Current Password",
+      "New Password", "Confirm Password", Update button
+
+  * "Admin - Request History"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * "Request History" title, "Current Month" menu, 
+        table(First Name, Last Name, PCVID, Supply, Unit, Quantity,
+        Location, Requested, Response, Fulfilled)
+
+--TODO: "master" does not have "Admin - Response Page".
+  * "Admin - Response Page"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
+    * table (TBD)
+-- TODO: No column titles (no change).
+    * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
+      Purchase & Reimburse, Special Instructions
+    * "Edit Default SMS", <textbox>, "160 Characters",
+       "Send Response" button
+
+--TODO: "master" does not have "Admin - Response Page".
+  * "Admin - Fulfilled Order"
+    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
+      Reports), Gear
     * "Request Manager" title
       * "Past Due Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request)
       * "Pending Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request)
       * "Response Tracker" subtitle", table: (PCVID, First Name,
+        Last Name, Supply, Unit, Quantity, Location, Request,
+        Response, Fulfilled, Received)
+
+......................................................................
+PCMO
+......................................................................
+
+  * "PCMO - Request Manager"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
+-- TODO: No title and wrong columns in PCMO - Request Manager.
+    * "Request Manager" title
+      * "Past Due Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request)
+      * "Pending Requests" subtitle", table: (PCVID, First Name,
+        Last Name, Supply, Unit, Quantity, Location, Request)
+      * "Response Tracker" subtitle", table: (PCVID, First Name,
+        Last Name, Supply, Unit, Quantity, Location, Request,
+        Response, Fulfilled, Received)
 
-  * PCV - Request History
+  * "PCMO - Request History"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear      
-    * "Request History" title, Current Month, table(First Name, 
-        Last Name, PCVID, Supply, Unit, Quantity, Location, Requested,
-        Fulfilled, Received)
+    * "Request History" title, "Current Month" dropdown menu, table(
+       First Name, Last Name, PCVID, Supply, Unit, Quantity, Location,
+       Requested, Fulfilled, Received)       
+-- TODO: No title and wrong columns in "PCMO - Request History".
 
-  * PCMO - Reports
+  * "PCMO - Reports"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
     * "Reports" title, "Click the report button to download a .csv
       file"
     * 3 buttons (Supply Requests, Fulfillment History, Request
       History)
+-- TODO: No title and wrong buttons in "PCMO - Reports".
 
-  * PCMO - Place a Request
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
-      Gear
+  * "PCMO - Place a Request"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
     * "Place a Request" title, "Select Volunteer to request for" menu
+    * bar 
+-- TODO: Wrong title "Request Form" instead of "Place a Request"
+    in simulation for "PCMO - Place a Request".
+-- TOOD: No "Select Volunteer to request for" menu and bar in
+    "PCMO - Place a Request".
     * "Select Supply" dropdown (list)
     * Location
-    * Units
+    * Units /* NOTE: app has "Units"; Simulation has "Unit" */
     * Quantity
     * "Special instructions area"
     * Submit button
 
-  * PCMO - Response Page
+  * "PCMO - Help"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
+      Gear
+    * text
+-- TODO: Compare help text with App.
+
+  * "PCMO - Change Password"
+    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
+    * "Change Password" title, email@email.com, "Current Password",
+            "New Password", "Confirm Password", Update button
+
+--TODO: "master" does not have "PCMO - Response Page".
+  * "PCMO - Response Page"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
       table (TBD)
-    -- TODO: No column titles (no change).
+-- TODO: No column titles (no change) on Response page.
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
        Purchase & Reimburse, Special Instructions)
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
 
-  * PCMO - Responded
+--TODO: "master" does not have "PCMO - Responded" page
+  * "PCMO - Responded"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear, Current Month"
     * "Request Manager" title
@@ -122,107 +225,28 @@ METLINK/TOUCH ANALYSIS
         Last Name, Supply, Unit, Quantity, Location, Request,
         Response, Fulfilled, Received)
 
-  * PCMO - Help
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports),
-      Gear
-    * text
-    -- AL: Compare text with App.
+......................................................................
+PCV
+......................................................................
 
-  * PCMO - Change Password
-    * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
-    * "Change Password" title, email@email.com, "Current Password",
-            "New Password", "Confirm Password", Update button
-
-  * Admin - Home
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Add User" subtitle, FirstName, LastName, Address/location,
-      Country menu, (NEW) PhoneNumber, (NEW) EmailAddress, PCVID,
-      AssignRole, Add button
-    * "Edit Account" subtitle, "Select Volunteer to edit", FirstName,
-      LastName, Address/location, Country menu, (NEW) EmailAddress,
-      PCVID, AssignedRole, "Assign PCMO", Edit button
- 
-  * Admin - Request Manager (part 1)
-    * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request,
-      Reports), Gear
-    * "Request Manager" title
-    * "Select Country" menu
-    -- AL: Must select a country before you get the tables.
-
-  * Admin - Request Manager (part 2)
-    * "Past Due Requests" subtitle", table: (PCVID, First Name,
-      Last Name, Supply, Unit, Quantity, Location, Request)
-    * "Pending Requests" subtitle", table: (PCVID, First Name,
-      Last Name, Supply, Unit, Quantity, Location, Request)
-    * "Response Tracker" subtitle", table: (PCVID, First Name,
-      Last Name, Supply, Unit, Quantity, Location, Request,
-      Response, Fulfilled, Received)
-    -- AL: Changed "Dosage" to "Unit" (3 times)
-
-  * Admin - Reports
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear, "Reports" title,
-    * "Click the report button to download a .csv file"
-    * 6 buttons (Supply Requests, Fulfillment History, Request
-      History, Recently Added Users, Recently Edited Users,
-      PCMO Response Times)
-
-  * Admin - Place a Request
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Place a Request" title, "Select Volunteer to request for" menu
+  * "PCV - Request Form" (was: New Order ("#/orders/new"))
+    * "Request Form" title, Gear
+    * First Name
+    * Last Name
+    * PCV ID
     * "Select Supply" dropdown (list)
     * Location
-    * Units
-    * Quantity
-    * "Special instructions area" textbox
+    * Quantity (drop "Dosage" and "Unit")
+    * Units /* NOTE: app has "Units"; Simulation has "Unit" */
+    * "Special instructions area"
     * Submit button
-    -- AL: Changed "Dosage" to "Unit"
 
-  * Admin - Response Page
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * table (TBD)
-    -- AL: No column titles (no change).
-    * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
-      Purchase & Reimburse, Special Instructions
-    * "Edit Default SMS", <textbox>, "160 Characters",
-       "Send Response" button
+  * "Success!" dialog (after "PCV Request Form")
+    * Success title, Gear, <instructions>, "Order Another Supply"
+      button, "Log Out" button 
 
-  * Admin - Fulfilled Order
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Request Manager" title
-      * "Past Due Requests" subtitle", table: (PCVID, First Name,
-        Last Name, Supply, Unit, Quantity, Location, Request)
-      * "Pending Requests" subtitle", table: (PCVID, First Name,
-        Last Name, Supply, Unit, Quantity, Location, Request)
-      * "Response Tracker" subtitle", table: (PCVID, First Name,
-        Last Name, Supply, Unit, Quantity, Location, Request,
-        Response, Fulfilled, Received)
-    -- AL: Changed "Dosage" to "Unit" (3 times).
-
-  * Admin - Help
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Help" Title, "NEED SPECIAL HELP TEXT"
-
-  * Admin - Change Password
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Change Password" title, email@email.com, "Current Password",
-            "New Password", "Confirm Password", Update button
-
-  * Admin - Request History
-    * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
-      Reports), Gear
-    * "Request History" title, "Current Month" menu, 
-        table(First Name, Last Name, PCVID, Supply,
-        Unit, Quantity, Location, Requested, Response, Fulfilled)
-    -- AL: Changed "Dosage" to "Unit"
-    -- AL: Add "Response" column if mssing
-
+----------------------------------------------------------------------
+STOPHERE
 ---------------------------------------------------------------------- 
 EXTRA
   * CSV File
@@ -238,5 +262,10 @@ EXTRA
   * (GONE)"Sign Up"
     * "First Name", "Last Name", "Email", "PCV ID", "Phone Number",
         "City", Country (menu), Password, "Password Confirmation"
+
+  * "PCV - Request History" (probably mobile) (8/28/2013:GONE)
+    * "Request History" title, Gear, table(Supply, Dose, QTY,
+      Request, Response)
+    -- TODO: Diane?: "Dose" instead of "Unit"on Request History?
 EOF
 
