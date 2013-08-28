@@ -87,6 +87,10 @@ ADMIN
       History, Recently Added Users, Recently Edited Users,
       PCMO Response Times)
 -- TODO: Wrong buttons in "Admin - Reports"
+-- TODO: "reports" branch: buttons are not vertical in "Admin - Reports".
+-- TODO: "reports" branch: buttons are not in right order in "Admin - Reports".
+-- TODO: "reports" branch: buttons not labeled correctly in "Admin - Reports".
+-- TODO: "reports" branch: 3 of 6 buttons do not work in "Admin - Reports".
 
   * "Admin - Place a Request"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
@@ -121,7 +125,7 @@ ADMIN
         table(First Name, Last Name, PCVID, Supply, Unit, Quantity,
         Location, Requested, Response, Fulfilled)
 
---TODO: "master" does not have "Admin - Response Page".
+-- TODO: "master" does not have "Admin - Response Page".
   * "Admin - Response Page"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
@@ -132,7 +136,7 @@ ADMIN
     * "Edit Default SMS", <textbox>, "160 Characters",
        "Send Response" button
 
---TODO: "master" does not have "Admin - Response Page".
+-- TODO: "master" does not have "Admin - Response Page".
   * "Admin - Fulfilled Order"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
@@ -202,7 +206,7 @@ PCMO
     * "Change Password" title, email@email.com, "Current Password",
             "New Password", "Confirm Password", Update button
 
---TODO: "master" does not have "PCMO - Response Page".
+-- TODO: "master" does not have "PCMO - Response Page".
   * "PCMO - Response Page"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
       table (TBD)
@@ -212,7 +216,7 @@ PCMO
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
 
---TODO: "master" does not have "PCMO - Responded" page
+-- TODO: "master" does not have "PCMO - Responded" page
   * "PCMO - Responded"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear, Current Month"
