@@ -6,10 +6,9 @@ SUMMARY
     
  4. 2 "Reports" buttons not working
 
- 3. "Request Manager" table/page is wrong.
- 5. No "Response Page" for admin/etc.
+ 3. "Request Manager"/"Responded"/"Fulfilled" table/page is wrong.
+ 5. No "Response Page" ("Filfillment Method" title) for admin/etc.
  6. "Request History" table/Title is wrong for pcmo/etc.
- 8. No "Responded" page for pcmo/etc
 
 ######################################################################
 METLINK/TOUCH ANALYSIS
@@ -145,7 +144,7 @@ ADMIN
     * "Edit Default SMS", <textbox>, "160 Characters",
        "Send Response" button
 
--5- TODO: "master" does not have "Admin - Response Page".
+-5- TODO: "master" does not have "Admin - Fulfilled Order Page".
   * "Admin - Fulfilled Order"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
@@ -222,8 +221,8 @@ PCMO
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
 
--8- TODO: "master" does not have "PCMO - Responded" page
-  * "PCMO - Responded"
+-3- TODO: "master" does not have "PCMO - Responded" page
+  * "PCMO - Responded" (really "Request Manager")
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear, Current Month"
     * "Request Manager" title
