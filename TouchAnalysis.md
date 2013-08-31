@@ -1,3 +1,17 @@
+SUMMARY
+ 1. Diana TODOs
+ 2. HELP text compares (premium feature: add admin text)
+
+ 7. (premium feature) No "Select Volunteer to request for" menu and bar in "PCMO - Place a Request".    
+    
+ 4. 2 "Reports" buttons not working
+
+ 3. "Request Manager" table/page is wrong.
+ 5. No "Response Page" for admin/etc.
+ 6. "Request History" table/Title is wrong for pcmo/etc.
+ 8. No "Responded" page for pcmo/etc
+
+######################################################################
 METLINK/TOUCH ANALYSIS
 ======================
 
@@ -15,7 +29,7 @@ METLINK/TOUCH ANALYSIS
   * "Mobile - Forgot password"
     * "Forgot Password", <instructions>, Email, PCVID, Cancel
        button, Submit button  
--- TODO: Diane?: new cancel button for "Mobile - Forgot password"?
+-1- TODO: Diane?: new cancel button for "Mobile - Forgot password"?
 
   * Mobile "Success" dialog
     * "Success!", <instructions>
@@ -27,7 +41,7 @@ METLINK/TOUCH ANALYSIS
   * "Desktop Forgot password"
     * Logo, PCMED link, "Forgot Password", <instructions>, Email,
       PCVID, Submit button  
--- TODO: Diane?: no cancel on "Desktop Forgot password"?
+-1- TODO: Diane?: no cancel on "Desktop Forgot password"?
 
   * Desktop "Success" dialog
     * Logo, PCMED link, "Success!", <instructions>
@@ -36,14 +50,14 @@ METLINK/TOUCH ANALYSIS
     * Icon (flag, "Peace Corps", "Medical Supplies", {country})
     * Gear **(NOTE: Not on SignIn Page)**
       * Request Supply (goes to "Request Form" below; not)
--- TODO: "Request Supply not on admin home page.
+        -- FYI: "Request Supply not as admin or PCMO.
       * Request History (goes to "Request History" below)
       * Change Password (Edit User: "#/users/edit")
         * "Change Password", Gear, Email, "Current Password",
             "New Password", "Confirm Password", Update button
       * Help (shows table of orders: "#/help")
         * <help text>
--- TODO: Compare help text with app.
+-2- TODO: Compare help text with app.
       * Sign Out (was "Log out")
 
 ......................................................................
@@ -59,14 +73,15 @@ ADMIN
     * "Edit Account" subtitle, "Select Volunteer to edit", bar,
       FirstName, LastName, Address/location, Country menu, 
       EmailAddress, PCVID, AssignedRole, "Assign PCMO", Edit button
--- TODO: Missing "Assign PCMO" field.
+    -- FYI: Assume missing "Assign PCMO" field is covered by
+       "Select Volunteer to edit".
   
   * "Admin - Request Manager" (part 1)
     * Icon, 4 tabs(Admin HomeRequest Manager, Place a Request,
       Reports), Gear
     * "Request Manager" title
     * "Select Country" menu
--- TODO: Missing "Select Country" for "Admin - Request Manager"
+-3- TODO: Missing "Select Country" for "Admin - Request Manager"
     * FYI: Must select a country before you get the tables (part 2).
 
   * "Admin - Request Manager" (part 2)
@@ -77,7 +92,7 @@ ADMIN
     * "Response Tracker" subtitle", table: (PCVID, First Name,
       Last Name, Supply, Unit, Quantity, Location, Request,
       Response, Fulfilled, Received)
--- TODO: Wrong columns in "Admin - Request Manager"
+-3- TODO: Wrong columns in "Admin - Request Manager"
 
   * "Admin - Reports"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
@@ -86,23 +101,17 @@ ADMIN
     * 6 buttons (Supply Requests, Fulfillment History, Request
       History, Recently Added Users, Recently Edited Users,
       PCMO Response Times)
--- TODO: Wrong buttons in "Admin - Reports"
--- TODO: "reports" branch: buttons are not vertical in "Admin - Reports".
--- TODO: "reports" branch: buttons are not in right order in "Admin - Reports".
--- TODO: "reports" branch: buttons not labeled correctly in "Admin - Reports".
--- TODO: "reports" branch: 3 of 6 buttons do not work in "Admin - Reports".
+-4- TODO: "reports" branch: [Supply Requests, PCMO Response Times]
+    buttons do not bring up file dialog in "Admin - Reports". TODO
 
   * "Admin - Place a Request"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
     * "Place a Request" title, "Select Volunteer to request for" menu
--- TODO: Wrong Title "Request Form" - should be "Place a Request"
--- TOOD: no bar
     * bar, "Select Supply" dropdown (list)
     * Location
     * Units /* NOTE: app has "Units"; Simulation has "Unit" */
     * Quantity
--- TODO: Quantity is before Units in app but after in simulation.
     * "Special instructions area" textbox
     * Submit button
 
@@ -110,7 +119,7 @@ ADMIN
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
     * "Help" Title, "NEED SPECIAL HELP TEXT"
--- TODO: NEED SPECIAL HELP TEXT for admin
+-2- TODO: NEED SPECIAL HELP TEXT for admin
 
   * "Admin - Change Password"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
@@ -125,18 +134,18 @@ ADMIN
         table(First Name, Last Name, PCVID, Supply, Unit, Quantity,
         Location, Requested, Response, Fulfilled)
 
--- TODO: "master" does not have "Admin - Response Page".
+-5- TODO: "master" does not have "Admin - Response Page".
   * "Admin - Response Page"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
     * table (TBD)
--- TODO: No column titles (no change).
+-5- TODO: No column titles (no change).
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
       Purchase & Reimburse, Special Instructions
     * "Edit Default SMS", <textbox>, "160 Characters",
        "Send Response" button
 
--- TODO: "master" does not have "Admin - Response Page".
+-5- TODO: "master" does not have "Admin - Response Page".
   * "Admin - Fulfilled Order"
     * Icon, 4 tabs(Admin Home, Request Manager, Place a Request,
       Reports), Gear
@@ -155,7 +164,7 @@ PCMO
 
   * "PCMO - Request Manager"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
--- TODO: No title and wrong columns in PCMO - Request Manager.
+-3- TODO: No title and wrong columns in PCMO - Request Manager.
     * "Request Manager" title
       * "Past Due Requests" subtitle", table: (PCVID, First Name,
         Last Name, Supply, Unit, Quantity, Location, Request)
@@ -170,7 +179,7 @@ PCMO
     * "Request History" title, "Current Month" dropdown menu, table(
        First Name, Last Name, PCVID, Supply, Unit, Quantity, Location,
        Requested, Fulfilled, Received)       
--- TODO: No title and wrong columns in "PCMO - Request History".
+-6- TODO: No title and wrong columns in "PCMO - Request History".
 
   * "PCMO - Reports"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
@@ -178,15 +187,12 @@ PCMO
       file"
     * 3 buttons (Supply Requests, Fulfillment History, Request
       History)
--- TODO: No title and wrong buttons in "PCMO - Reports".
 
   * "PCMO - Place a Request"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
     * "Place a Request" title, "Select Volunteer to request for" menu
     * bar 
--- TODO: Wrong title "Request Form" instead of "Place a Request"
-    in simulation for "PCMO - Place a Request".
--- TOOD: No "Select Volunteer to request for" menu and bar in
+-7- TODO: No "Select Volunteer to request for" menu and bar in
     "PCMO - Place a Request".
     * "Select Supply" dropdown (list)
     * Location
@@ -199,24 +205,24 @@ PCMO
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear
     * text
--- TODO: Compare help text with App.
+-2- TODO: Compare help text with App.
 
   * "PCMO - Change Password"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear
     * "Change Password" title, email@email.com, "Current Password",
             "New Password", "Confirm Password", Update button
 
--- TODO: "master" does not have "PCMO - Response Page".
+-5- TODO: "master" does not have "PCMO - Response Page".
   * "PCMO - Response Page"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports), Gear,
       table (TBD)
--- TODO: No column titles (no change) on Response page.
+-5- TODO: No column titles (no change) on Response page.
     * "Fulfillment Method" title, 4 radiobuttons (Delivery, PickUp,
        Purchase & Reimburse, Special Instructions)
     * "Edit Default SMS", <textbox>, "160 Characters",
       "Send Response" button
 
--- TODO: "master" does not have "PCMO - Responded" page
+-8- TODO: "master" does not have "PCMO - Responded" page
   * "PCMO - Responded"
     * Icon, 3 tabs(Request Manager, Place a Request, Reports),
       Gear, Current Month"
@@ -271,5 +277,16 @@ EXTRA
     * "Request History" title, Gear, table(Supply, Dose, QTY,
       Request, Response)
     -- TODO: Diane?: "Dose" instead of "Unit"on Request History?
+
+======================================================================
+FIXED
+
+ xx. FIXED (8/31/2013)
+    -- TODO: Wrong Title "Request Form" - should be "Place a Request" for Admin
+    -- TODO: Wrong title "Request Form" instead of "Place a Request"
+       in simulation for "PCMO - Place a Request".
+    -- TODO: Add bar before "Select Supply" for Place a Request for Admin
+    -- TODO: Quantity is before Units in app but after in simulation .
+    -- TODO: No title and wrong buttons in "Admin/PCMO - Reports".
 EOF
 
