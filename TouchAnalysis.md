@@ -1,16 +1,3 @@
-SUMMARY
- 1. Diana TODOs
- 2. HELP text compares (premium feature: add admin text)
-
- 7. (premium feature) No "Select Volunteer to request for" menu and bar in "PCMO - Place a Request".    
-    
- 4. 2 "Reports" buttons not working
-
- 3. "Request Manager"/"Responded"/"Fulfilled" table/page is wrong.
- 5. No "Response Page" ("Filfillment Method" title) for admin/etc.
- 6. "Request History" table/Title is wrong for pcmo/etc.
-
-######################################################################
 METLINK/TOUCH ANALYSIS
 ======================
 
