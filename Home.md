@@ -8,6 +8,7 @@ Welcome to the Medlink wiki!
    * [[PCMedlink-Simulation-URL:--Use-for-Interactive-Design-Flows]]
    * [[PCMO-Interview-Transcript]]
    * [[User-Experience-Design-Objectives]]
+   * [UX Design Strategy Document](https://github.com/atlrug-rhok/medlink/tree/master/doc/PCmedlink_UX Strategy.pdf)
 
  * Team Related
    * [[RHOK-Involvement]]
