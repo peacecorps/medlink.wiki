@@ -13,5 +13,4 @@
  * [[Media_Links]]
  * [[Summary]]
  * [[Uniqueness]]
- * [[PCmedlink_UX Strategy.pdf]]
 
