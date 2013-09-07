@@ -1,5 +1,3 @@
-
-
 HOW TO ORDER PERSONAL MEDICAL SUPPLIES 
 
 Ordering Medical Supplies for personal use has never been easier.  
