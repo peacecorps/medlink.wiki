@@ -16,6 +16,7 @@ Welcome to the Medlink wiki!
    * [[CHECKLIST]]
    * [[Hack-Night]]
    * [[Govathon-4q-2013]]
+   * [[New-Person-Info]]
 
  * Testing
    * [[TouchAnalysis]]
