@@ -6,10 +6,10 @@
        * #186: Change static test data to random.
          * Speed up tests: Found 11/4/2013: http://aaron-jensen.com/post/5019042852/speed-up-your-rspec-cucumber-run
    * SMS-DEVS
-     * #164: ClickaTell -- Clickatell gem (separate ESN page)
+     * #164: ClickaTell -- Clickatell gem (separate ESN page/G)
    * GUI-DEVS
      * #158: Datepicker Nitpicks
-     * #159: Placeholder (separate ESN page)
+     * #159: Placeholder (separate ESN page/G)
      * #172: Must "Place order on behalf of ... default location
      * #140: Not User.all filter
      * #217: Upgrade to Bootstrap 3
