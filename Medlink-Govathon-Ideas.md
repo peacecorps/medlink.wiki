@@ -1,4 +1,3 @@
- * GOVATHON/MEDLINK TEAM IDEAS
    * TESTERS
      * Identify blind spots.
      * Tests for Multi-user mode.
