@@ -15,5 +15,5 @@
      * #217: Upgrade to Bootstrap 3
      * #45: Performance (Yslow)
    * CORE-DEVS
-     * #150: Dosage (separate ESN page)
+     * #170: Dosage (separate ESN page)
      * #191: How handle bad emails?
