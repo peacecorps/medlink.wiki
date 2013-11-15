@@ -1,6 +1,6 @@
-
  * [[New-Person-Info]]
 
+ * Ideas
    * TESTERS
      * Identify blind spots.
      * Tests for Multi-user mode.
