@@ -1,0 +1,20 @@
+ * GOVATHON/MEDLINK TEAM IDEAS
+   * TESTERS
+     * Identify blind spots.
+     * Tests for Multi-user mode.
+     * Install Medlink on PC/XP and run tests.
+     * Identify static data:
+       * #186: Change static test data to random.
+         * Speed up tests: Found 11/4/2013: http://aaron-jensen.com/post/5019042852/speed-up-your-rspec-cucumber-run
+   * SMS-DEVS
+     * #164: ClickaTell -- Clickatell gem (separate ESN page)
+   * AJAX-DEVS
+     * #158: Datepicker Nitpicks
+     * #159: Placeholder (separate ESN page)
+     * #172: Must "Place order on behalf of ... default location
+     * #140: Not User.all filter
+     * #217: Upgrade to Bootstrap 3
+     * #45: Performance (Yslow)
+   * CORE-DEVS
+     * #150: Dosage (separate ESN page)
+     * #191: How handle bad emails?
