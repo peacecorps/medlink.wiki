@@ -1,5 +1,8 @@
  * [[New-Person-Info]]
 
+ * Deploys
+    * http://medlink-staging.herokuapp.com
+    * http://pcmedlink.org
  * Ideas
    * TESTERS
      * Identify blind spots.
