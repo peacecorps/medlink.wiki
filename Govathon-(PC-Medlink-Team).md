@@ -17,7 +17,7 @@
      * #158: Datepicker Nitpicks
      * #159: Placeholder (separate ESN page/G)
      * #172: Must "Place order on behalf of ... default location
-     * #140: Not User.all filter
+     * #140: Not User.all filter - **Chae**
      * #217: Upgrade to Bootstrap 3
      * #45: Performance (Yslow)
    * CORE-DEVS
