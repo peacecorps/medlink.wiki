@@ -22,4 +22,3 @@
      * #45: Performance (Yslow)
    * CORE-DEVS
      * #191: How handle bad emails?
-     * #216: pcv_id presence validation for Admin and PCMOs - **Chae**
