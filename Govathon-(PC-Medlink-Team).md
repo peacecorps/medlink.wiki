@@ -16,7 +16,7 @@
    * GUI-DEVS
      * #158: Datepicker Nitpicks
      * #159: Placeholder (separate ESN page/G)
-     * #172: Must "Place order on behalf of ... default location
+     * #172: Must "Place order on behalf of ... default location - **Chae**
      * #140: Not User.all filter - closed
      * #217: Upgrade to Bootstrap 3 - **Gerry**
      * #45: Performance (Yslow)
