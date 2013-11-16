@@ -17,8 +17,9 @@
      * #158: Datepicker Nitpicks
      * #159: Placeholder (separate ESN page/G)
      * #172: Must "Place order on behalf of ... default location
-     * #140: Not User.all filter - **Chae**
+     * #140: Not User.all filter - closed
      * #217: Upgrade to Bootstrap 3 - **Gerry**
      * #45: Performance (Yslow)
    * CORE-DEVS
      * #191: How handle bad emails?
+     * #216: pcv_id presence validation for Admin and PCMOs - **Chae**
