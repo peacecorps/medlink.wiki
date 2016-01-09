@@ -3,6 +3,7 @@
 * Check that post Health Unit members have active accounts
 * Send to Health Unit (PCMO, and MA, MS) CD, DMO, Country Desk officer- After onboarding unless advised communication is directed only to Health Unit.
 * Best Practice: advise Post to begin Volunteers on Medlink mid-month so that the first ordering period is within 2 weeks, rather than a month- this will help volunteers to know and trust the system- helps with adoption and adherence. 
+* Remind Point of Contact to edit supply list prior to Uploading Volunteer CSV
 
 Links to Google Docs, Text below
 
