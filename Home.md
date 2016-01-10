@@ -26,8 +26,8 @@ Welcome to the Medlink wiki!
    * [Paul's Pictures](https://plus.google.com/photos/113892913618761149737/albums/5909804394631383233)
 
  * Admin Resources
+   * [[Responsibilities]]
    * [[Onboarding]]
    * [[Uploading Volunteers]]
    * [[Promotional]]
-
 
