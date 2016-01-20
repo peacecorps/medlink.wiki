@@ -76,11 +76,11 @@ We are pleased to announce a streamlined process for you to order non-prescripti
 PC Medlink Tutorials
  
 Here’s how PC Medlink will work and a few changes that you can expect to the medical supply process:
+
 You can order any non-prescription item via SMS or the Internet at any time
- You’ll receive an automated confirmation that your order has been received and when you can expect it to be available
- Your Health Unit will respond to orders the first week of every month.
+ You’ll receive an automated confirmation that your order has been received and when you can expect to hear a response from your health unit.
  
-We are excited to pilot this new tool with Volunteers in your country and look forward to your feedback so we can continually improve it.  Please note that the cellphone number that will be uploaded into the system is the one that Peace Corps has on file.  Please edit your profile in PC Medlink to update this phone number if it has changed, as well as inform your post.
+We are excited to pilot this new tool with Volunteers in your country and look forward to your feedback so we can continually improve it.  Please note that the cellphone number that will be uploaded into the system is the one that Peace Corps has on file.  
                
 Please keep in mind this does not limit you from ordering or receiving any medical supplies you need to be healthy at site.   PC Medlink is a tool we developed to help streamline and organize the management of orders of non-urgent care needs, as always, if you have any urgent care needs please contact your health unit.
  
